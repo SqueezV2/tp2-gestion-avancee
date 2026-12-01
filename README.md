@@ -8,3 +8,5 @@ Version: 1.0.0
 
 - Afficher les apprenants
 - Ajouter un apprenant
+
+Projet développé dans le cadre du TP DevOps.
