@@ -20,3 +20,11 @@ function ajouterapprenant() {
   document.getElementById("liste").appendChild(element);
   champ.value = "";
 }
+
+function supprimerapprenant(bouton) {
+  bouton.parentElement.remove();
+}
+
+// Fonctionnalité de recherche en cours de développement
+// Recherche d'un apprenant par son nom
+}
