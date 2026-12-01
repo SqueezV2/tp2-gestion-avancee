@@ -2,8 +2,8 @@ function ajouterapprenant() {
   const champ = document.getElementById("nom");
   const nom = champ.value.trim();
 
-  if (nom === "") {
-    alert("Veuillez saisir un nom.");
+  if (nom.length < 2) {
+    alert("Le nom doit contenir au moins deux caractères.");
     return;
   }
 
@@ -19,8 +19,4 @@ function ajouterapprenant() {
 
   document.getElementById("liste").appendChild(element);
   champ.value = "";
-}
-
-function supprimerapprenant(bouton) {
-  bouton.parentElement.remove();
 }
